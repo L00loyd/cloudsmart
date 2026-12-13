@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - CloudSmart Inventory</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body data-page="products">
+    <nav class="navbar">
+        <h1>CloudSmart Inventory</h1>
+        <div class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="add-product.html">Add Product</a>
+            <a href="stock.html">Stock Management</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="panel">
+            <h2>Product Inventory</h2>
+            
+            <div class="form-group">
+                <label for="searchInput">Search by Name or SKU</label>
+                <input type="search" id="searchInput" placeholder="e.g. Dell or DL-5440...">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>SKU</th>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Supplier</th>
+                            <th>Price</th>
+                            <th>Qty</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTable">
+                        <!-- Rendered by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

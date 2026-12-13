@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CloudSmart Inventory</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+    <nav class="navbar">
+        <h1>CloudSmart Inventory</h1>
+        <div class="nav-links">
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="add-product.html">Add Product</a>
+            <a href="stock.html">Stock Management</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2>Dashboard Overview</h2>
+        
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span>Total Products</span>
+                <strong id="totalProducts">0</strong>
+            </div>
+            <div class="stat-box">
+                <span>Total Units in Stock</span>
+                <strong id="totalUnits">0</strong>
+            </div>
+            <div class="stat-box">
+                <span style="color:#c0392b;">Low Stock Alerts</span>
+                <strong id="lowStockCount" style="color:#c0392b;">0</strong>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Requires Restocking (Low Stock)</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>SKU</th>
+                            <th>Product Name</th>
+                            <th>Stock Qty</th>
+                            <th>Reorder Level</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lowStockTable">
+                        <!-- Rendered by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

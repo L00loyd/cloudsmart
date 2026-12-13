@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Management - CloudSmart Inventory</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body data-page="stock">
+    <nav class="navbar">
+        <h1>CloudSmart Inventory</h1>
+        <div class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="add-product.html">Add Product</a>
+            <a href="stock.html" class="active">Stock Management</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="panel">
+            <h2>Record Stock Movement</h2>
+            
+            <div id="formMessage" class="message" role="alert"></div>
+
+            <form id="stockForm">
+                <div class="form-group">
+                    <label for="productSelect">Select Product *</label>
+                    <select id="productSelect" required>
+                        <option value="">Select a product...</option>
+                        <!-- Populated by JS -->
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="movementType">Movement Type *</label>
+                        <select id="movementType" required>
+                            <option value="IN">IN (Restock)</option>
+                            <option value="OUT">OUT (Dispatch/Sale)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Quantity *</label>
+                        <input type="number" id="quantity" min="1" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Record Movement</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
